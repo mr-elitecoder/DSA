@@ -3,7 +3,7 @@
 ![Language](https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active%20Learning-success?style=for-the-badge)
 ![Source](https://img.shields.io/badge/Sheet-Apna%20College-ff69b4?style=for-the-badge)
-![Progress](https://img.shields.io/badge/Progress-0%25-red?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-30%25-red?style=for-the-badge)
 
 ---
 
