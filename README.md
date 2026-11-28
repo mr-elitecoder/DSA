@@ -27,7 +27,7 @@ This repository is intended for **placements, interviews, and competitive progra
 
 | Topic                    | Solved | Total  |
 | ------------------------ | ------ | ------ |
-| Arrays                   | 0      | 27     |
+| Arrays                   | 17      | 27     |
 | Strings                  | 0      | 12     |
 | Binary Search            | 0      | 7      |
 | Recursion & Backtracking | 0      | 12     |
